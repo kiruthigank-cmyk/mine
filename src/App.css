@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  height: 100vh;
+  color: white;
+  position: relative;
+  padding-top: 100px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 10px;
+}
+
+.yesBtn {
+  background-color: white;
+  color: #ff4d6d;
+}
+
+.yesBtn:hover {
+  transform: scale(1.1);
+}
+
+.noBtn {
+  background-color: #ff4d6d;
+  color: white;
+  position: absolute;
+}
+
+.loveMessage {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.codeLove {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-family: monospace;
+  color: #00ff99;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Floating Hearts Animation */
+
+.hearts::before,
+.hearts::after {
+  content: "💖 💕 💘 💗 💓 💞";
+  position: absolute;
+  width: 100%;
+  animation: float 10s linear infinite;
+  font-size: 24px;
+  opacity: 0.6;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-10vh); }
+}
+/*.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+*/
